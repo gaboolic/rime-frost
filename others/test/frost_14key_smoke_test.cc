@@ -35,7 +35,7 @@ int candidate_index(RimeSessionId session, const std::string& text, const std::s
   while (api->candidate_list_next(&list)) {
     if (list.candidate.text && text == list.candidate.text) {
       const char* comment = list.candidate.comment;
-      if (comment && pinyin == comment) {
+      if (pinyin == (comment ? comment : "")) {
         result = list.index;
         break;
       }
@@ -117,6 +117,10 @@ int main(int argc, char** argv) {
   api->free_commit(&commit);
   expect_input(session, "");
 
+  input(session, "bugao");
+  candidate_index(session, "十四键短语测试", "");
+  api->clear_composition(session);
+
   struct DoublePinyinCase {
     const char* schema;
     const char* second_syllable;
@@ -144,6 +148,11 @@ int main(int argc, char** argv) {
     require(commit.text && std::string(commit.text) == "你好", "wrong double pinyin phrase");
     api->free_commit(&commit);
     expect_input(session, "");
+
+    input(session, "bu");
+    input(session, test.second_syllable);
+    candidate_index(session, "十四键短语测试", "");
+    api->clear_composition(session);
   }
 
   api->destroy_session(session);

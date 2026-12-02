@@ -22,6 +22,8 @@ grammar:
 translator:
   __include: rime_frost_14key.schema:/translator
   prism: rime_frost_double_pinyin_14key
+custom_phrase:
+  __include: rime_frost_14key.schema:/custom_phrase
 
 speller:
   alphabet: qetuoadgjlzcbm
