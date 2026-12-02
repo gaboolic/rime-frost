@@ -5157,3 +5157,112 @@ sort: by_weight
 混币	hun bi	0
 萌宝	meng bao	0
 细纲	xi gang	0
+
+# 2026-12-02 新增：ethereum.org 中文站缺词（107 词）
+链下	lian xia	0
+链外	lian wai	0
+主网	zhu wang	0
+主链	zhu lian	0
+父链	fu lian	0
+根链	gen lian	0
+多链	duo lian	0
+链头	lian tou	0
+叔块	shu kuai	0
+废块	fei kuai	0
+出块	chu kuai	0
+逐块	zhu kuai	0
+双签	shuang qian	0
+盲签	mang qian	0
+下溢	xia yi	0
+零层	ling ceng	0
+卷叠	juan die	0
+喂价	wei jia	0
+模幂	mo mi	0
+元币	yuan bi	0
+标头	biao tou	0
+吉瓦	ji wa	0
+负碳	fu tan	0
+跨层	kua ceng	0
+芬尼	fen ni	0
+原像	yuan xiang	0
+黑入	hei ru	0
+端序	duan xu	0
+大端序	da duan xu	0
+小端序	xiao duan xu	0
+说明符	shuo ming fu	0
+质押者	zhi ya zhe	0
+质押池	zhi ya chi	0
+梦幻体育	meng huan ti yu	0
+一层网络	yi ceng wang luo	0
+独立质押	du li zhi ya	0
+联合质押	lian he zhi ya	0
+跨链桥	kua lian qiao	0
+包含列表	bao han lie biao	0
+分叉选择	fen cha xuan ze	0
+提款地址	ti kuan di zhi	0
+提款凭证	ti kuan ping zheng	0
+提款密钥	ti kuan mi yao	0
+提款请求	ti kuan qing qiu	0
+抗审查性	kang shen cha xing	0
+无须信任	wu xu xin ren	0
+欺诈证明	qi zha zheng ming	0
+密码短语	mi ma duan yu	0
+有效余额	you xiao yu e	0
+见证数据	jian zheng shu ju	0
+默克尔树	mo ke er shu	0
+授权额度	shou quan e du	0
+非同质化	fei tong zhi hua	0
+区块生产	qu kuai sheng chan	0
+斑点空间	ban dian kong jian	0
+权威证明	quan wei zheng ming	0
+归档节点	gui dang jie dian	0
+信任假设	xin ren jia she	0
+弱主观性	ruo zhu guan xing	0
+引导节点	yin dao jie dian	0
+沃克尔树	wo ke er shu	0
+诈骗代币	zha pian dai bi	0
+漏洞赏金	lou dong shang jin	0
+隐形地址	yin xing di zhi	0
+外围合约	wai wei he yue	0
+执行负载	zhi xing fu zai	0
+费用市场	fei yong shi chang	0
+怠工泄漏	dai gong xie lou	0
+乐观汇总	le guan hui zong	0
+攻击向量	gong ji xiang liang	0
+边缘情况	bian yuan qing kuang	0
+无效化器	wu xiao hua qi	0
+社交图谱	she jiao tu pu	0
+恢复短语	hui fu duan yu	0
+双重支付	shuang chong zhi fu	0
+状态过期	zhuang tai guo qi	0
+女巫攻击	nv wu gong ji	0
+碳信用额	tan xin yong e	0
+瞬态存储	shun tai cun chu	0
+钻石模式	zuan shi mo shi	0
+广义索引	guang yi suo yin	0
+流言传播	liu yan chuan bo	0
+事前重组	shi qian chong zu	0
+事后重组	shi hou chong zu	0
+雪崩攻击	xue beng gong ji	0
+跳转目标	tiao zhuan mu biao	0
+去信任化	qu xin ren hua	0
+丹克分片	dan ke fen pian	0
+登昆升级	deng kun sheng ji	0
+伦敦升级	lun dun sheng ji	0
+箭形冰川	jian xing bing chuan	0
+缪尔冰川	miu er bing chuan	0
+佩克特拉	pei ke te la	0
+弗萨卡	fu sa ka	0
+登昆	deng kun	0
+德内布	de nei bu	0
+尤尼斯瓦普	you ni si wa pu	0
+切恩林克	qie en lin ke	0
+埃基德纳	ai ji de na	0
+莱特豪斯	lai te hao si	0
+尼姆巴斯	ni mu ba si	0
+普莱斯姆	pu lai si mu	0
+洛德斯塔	luo de si ta	0
+泰库	tai ku	0
+贝苏	bei su	0
+埃里贡	ai li gong	0
+奈瑟曼德	nai se man de	0
