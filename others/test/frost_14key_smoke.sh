@@ -19,6 +19,9 @@ cp -R "$root"/{cn_dicts,cn_dicts_cell} "$scratch/shared/"
   printf 'patch:\n  schema_list:\n'
   printf '    - schema: %s\n' "${schemas[@]}"
 } > "$scratch/user/default.custom.yaml"
+# Use the actual fourteen-key keycodes, not the unfurled double-pinyin spelling.
+cp "$root/custom_phrase.txt" "$scratch/user/"
+printf '\n十四键短语测试\t%s\t100\n' bugao bugj bugc >> "$scratch/user/custom_phrase.txt"
 
 "${CXX:-c++}" -std=c++11 "$root/others/test/frost_14key_smoke_test.cc" \
   -lrime -o "$scratch/smoke"

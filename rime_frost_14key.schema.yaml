@@ -34,6 +34,7 @@ engine:
   translators:
     - punct_translator
     - script_translator
+    - table_translator@custom_phrase  # 按实际十四键编码匹配 custom_phrase.txt
   filters:
     - simplifier@traditionalize
     - uniquifier
@@ -61,6 +62,9 @@ translator:
   spelling_hints: 100
   comment_format: []       # 保留候选的实际拼音，供前端显示或区分同码拼音
   preedit_format: []       # 预编辑保留十四键编码，不假定一个键对应一个拼音字母
+
+custom_phrase:
+  __include: rime_frost.schema:/custom_phrase
 
 speller:
   alphabet: qetuoadgjlzcbm
