@@ -6524,3 +6524,645 @@ T2航站楼	T2 hang zhan lou	19
 财务司	cai wu si	0
 卡尔塔	ka er ta	0
 龙昆南	long kun nan	0
+
+# 2026-12-05 新增：腾讯词库清理（地名/机构 640 词）
+上兴镇	shang xing zhen	0
+上坝村	shang ba cun	0
+上海市人大常委会	shang hai shi ren da chang wei hui	0
+上湾村	shang wan cun	0
+下坝村	xia ba cun	0
+下塘镇	xia tang zhen	0
+下寨村	xia zhai cun	0
+下梅村	xia mei cun	0
+下湾村	xia wan cun	0
+业务楼	ye wu lou	0
+东一街	dong yi jie	0
+东升镇	dong sheng zhen	0
+东坑镇	dong keng zhen	0
+东滨路	dong bin lu	0
+东街村	dong jie cun	0
+东阳镇	dong yang zhen	0
+东风镇	dong feng zhen	0
+两河镇	liang he zhen	0
+两英镇	liang ying zhen	0
+严塘镇	yan tang zhen	0
+中共中央北方局	zhong gong zhong yang bei fang ju	0
+中和区	zhong he qu	0
+中和村	zhong he cun	0
+中和路	zhong he lu	0
+中国农学会	zhong guo nong xue hui	0
+中国国家旅游局	zhong guo guo jia lv you ju	0
+中国图书馆学会	zhong guo tu shu guan xue hui	0
+中国康复研究中心	zhong guo kang fu yan jiu zhong xin	0
+中国教会	zhong guo jiao hui	0
+中国新闻摄影学会	zhong guo xin wen she ying xue hui	0
+中国服装协会	zhong guo fu zhuang xie hui	0
+中国残疾人艺术团	zhong guo can ji ren yi shu tuan	0
+中国水产学会	zhong guo shui chan xue hui	0
+中国水利学会	zhong guo shui li xue hui	0
+中国画研究院	zhong guo hua yan jiu yuan	0
+中国航空学会	zhong guo hang kong xue hui	0
+中国驻韩国大使馆	zhong guo zhu han guo da shi guan	0
+中央政法委员会	zhong yang zheng fa wei yuan hui	0
+中寨村	zhong zhai cun	0
+串场河	chuan chang he	0
+临城镇	lin cheng zhen	0
+义堂镇	yi tang zhen	0
+乌苏镇	wu su zhen	0
+乔庄村	qiao zhuang cun	0
+九襄镇	jiu xiang zhen	0
+乾元镇	qian yuan zhen	0
+于庄村	yu zhuang cun	0
+五宝镇	wu bao zhen	0
+五山站	wu shan zhan	0
+五祖寺	wu zu si	0
+井冈山革命博物馆	jing gang shan ge ming bo wu guan	0
+井岗镇	jing gang zhen	0
+井岸镇	jing an zhen	0
+亚残会	ya can hui	0
+仁兆镇	ren zhao zhen	0
+以色列外交部	yi se lie wai jiao bu	0
+伊图里河	yi tu li he	0
+伊朗外交部	yi lang wai jiao bu	0
+伊滨区	yi bin qu	0
+众兴镇	zhong xing zhen	0
+伙头军	huo tou jun	0
+伯南布哥州	bo nan bu ge zhou	0
+依兰镇	yi lan zhen	0
+侯庄村	hou zhuang cun	0
+俄空军	e kong jun	0
+保和镇	bao he zhen	0
+保安镇	bao an zhen	0
+光侨路	guang qiao lu	0
+光明港	guang ming gang	0
+光福寺	guang fu si	0
+党建读物出版社	dang jian du wu chu ban she	0
+八九里	ba jiu li	0
+公园道路	gong yuan dao lu	0
+公常路	gong chang lu	0
+公滨路	gong bin lu	0
+关庄村	guan zhuang cun	0
+兴港路	xing gang lu	0
+农科村	nong ke cun	0
+农高区	nong gao qu	0
+冯家镇	feng jia zhen	0
+冯庄村	feng zhuang cun	0
+冰峪沟	bing yu gou	0
+净选盟	jing xuan meng	0
+刘寨村	liu zhai cun	0
+前岐镇	qian qi zhen	0
+前庄村	qian zhuang cun	0
+北京大学附属中学	bei jing da xue fu shu zhong xue	0
+北京市人大常委会	bei jing shi ren da chang wei hui	0
+北京市社会科学院	bei jing shi she hui ke xue yuan	0
+北碧府	bei bi fu	0
+北高镇	bei gao zhen	0
+十七路	shi qi lu	0
+十二团	shi er tuan	0
+十二里	shi er li	0
+十二队	shi er dui	0
+千山风景区	qian shan feng jing qu	0
+华埠镇	hua bu zhen	0
+华荣路	hua rong lu	0
+南共市	nan gong shi	0
+南兴镇	nan xing zhen	0
+南北镇	nan bei zhen	0
+南塘镇	nan tang zhen	0
+南峪村	nan yu cun	0
+南川河	nan chuan he	0
+南水镇	nan shui zhen	0
+南沟村	nan gou cun	0
+博克岛	bo ke dao	0
+博望镇	bo wang zhen	0
+占陇镇	zhan long zhen	0
+卡芬堡	ka fen bao	0
+卡若区	ka ruo qu	0
+卫生镇	wei sheng zhen	0
+印乔镇	yin qiao zhen	0
+双塘镇	shuang tang zhen	0
+双桥镇	shuang qiao zhen	0
+双港镇	shuang gang zhen	0
+双湾镇	shuang wan zhen	0
+古林镇	gu lin zhen	0
+台柳路	tai liu lu	0
+叶榭镇	ye xie zhen	0
+叶集区	ye ji qu	0
+合庆镇	he qing zhen	0
+合德镇	he de zhen	0
+后湾村	hou wan cun	0
+后溪镇	hou xi zhen	0
+后白镇	hou bai zhen	0
+后营村	hou ying cun	0
+吐鲁沟	tu lu gou	0
+吕艺镇	lv yi zhen	0
+吴家镇	wu jia zhen	0
+吴庄村	wu zhuang cun	0
+商鼎路	shang ding lu	0
+善光寺	shan guang si	0
+喻屯镇	yu tun zhen	0
+噩尽岛	e jin dao	0
+固东镇	gu dong zhen	0
+坂东镇	ban dong zhen	0
+坪上村	ping shang cun	0
+城川镇	cheng chuan zhen	0
+培灵会	pei ling hui	0
+塔川村	ta chuan cun	0
+塔斯马尼亚州	ta si ma ni ya zhou	0
+墨尔本市	mo er ben shi	0
+外冈镇	wai gang zhen	0
+大交路	da jiao lu	0
+大元村	da yuan cun	0
+大冈镇	da gang zhen	0
+大周镇	da zhou zhen	0
+大安镇	da an zhen	0
+大容山	da rong shan	0
+大柘镇	da zhe zhen	0
+大沥镇	da li zhen	0
+大河乡	da he xiang	0
+大洲岛	da zhou dao	0
+大湖镇	da hu zhen	0
+大营门	da ying men	0
+大连实德队	da lian shi de dui	0
+天安门国旗护卫队	tian an men guo qi hu wei dui	0
+天寿路	tian shou lu	0
+天津警备区	tian jin jing bei qu	0
+天穆镇	tian mu zhen	0
+天露山	tian lu shan	0
+天龙镇	tian long zhen	0
+太和村	tai he cun	0
+太平乡	tai ping xiang	0
+太阳山	tai yang shan	0
+头门港	tou men gang	0
+夹皮沟	jia pi gou	0
+威海港	wei hai gang	0
+安哥拉政府	an ge la zheng fu	0
+安宜镇	an yi zhen	0
+安居镇	an ju zhen	0
+安流镇	an liu zhen	0
+宏济堂	hong ji tang	0
+官庄村	guan zhuang cun	0
+官庄镇	guan zhuang zhen	0
+官林镇	guan lin zhen	0
+宝晶宫	bao jing gong	0
+容州镇	rong zhou zhen	0
+富林镇	fu lin zhen	0
+寺湾镇	si wan zhen	0
+寿昌镇	shou chang zhen	0
+小凉山	xiao liang shan	0
+小南河	xiao nan he	0
+小纪镇	xiao ji zhen	0
+小黑河	xiao hei he	0
+尚庄村	shang zhuang cun	0
+尹庄村	yin zhuang cun	0
+尹集镇	yin ji zhen	0
+屠甸镇	tu dian zhen	0
+山丘区	shan qiu qu	0
+岔河镇	cha he zhen	0
+岳华峰	yue hua feng	0
+岳庄村	yue zhuang cun	0
+崇福镇	chong fu zhen	0
+工代会	gong dai hui	0
+市建局	shi jian ju	0
+市消委会	shi xiao wei hui	0
+布吉站	bu ji zhan	0
+布吉镇	bu ji zhen	0
+布哈里	bu ha li	0
+布宜诺斯艾利斯市	bu yi nuo si ai li si shi	0
+常家镇	chang jia zhen	0
+平山镇	ping shan zhen	0
+平桂区	ping gui qu	0
+平海镇	ping hai zhen	0
+平田村	ping tian cun	0
+幸福乡	xing fu xiang	0
+广福村	guang fu cun	0
+广福镇	guang fu zhen	0
+广西军区	guang xi jun qu	0
+庆云寺	qing yun si	0
+店埠镇	dian bu zhen	0
+庵埠镇	an bu zhen	0
+康华路	kang hua lu	0
+康安路	kang an lu	0
+廉州镇	lian zhou zhen	0
+开州区	kai zhou qu	0
+张坂镇	zhang ban zhen	0
+张堰镇	zhang yan zhen	0
+张村乡	zhang cun xiang	0
+张浦镇	zhang pu zhen	0
+张渚镇	zhang zhu zhen	0
+张湾村	zhang wan cun	0
+张营村	zhang ying cun	0
+弥牟镇	mi mou zhen	0
+归春河	gui chun he	0
+彝海镇	yi hai zhen	0
+彩塘镇	cai tang zhen	0
+彭庄村	peng zhuang cun	0
+彭浦镇	peng pu zhen	0
+徐庄村	xu zhuang cun	0
+徐泾镇	xu jing zhen	0
+御景湾	yu jing wan	0
+志愿团	zhi yuan tuan	0
+慧济寺	hui ji si	0
+戈亚斯州	ge ya si zhou	0
+成佳镇	cheng jia zhen	0
+戴埠镇	dai bu zhen	0
+才湾镇	cai wan zhen	0
+托素湖	tuo su hu	0
+技术开发区	ji shu kai fa qu	0
+投资区	tou zi qu	0
+抱犊寨	bao du zhai	0
+择捉岛	ze zhuo dao	0
+拿督斯里	na du si li	0
+探沂镇	tan yi zhen	0
+支塘镇	zhi tang zhen	0
+政协常委会	zheng xie chang wei hui	0
+教科文卫委员会	jiao ke wen wei wei yuan hui	0
+斯里巴加湾市	si li ba jia wan shi	0
+新和村	xin he cun	0
+新建村	xin jian cun	0
+新开岭	xin kai ling	0
+新汴河	xin bian he	0
+新河镇	xin he zhen	0
+新港路	xin gang lu	0
+新登镇	xin deng zhen	0
+新窑镇	xin yao zhen	0
+新立屯	xin li tun	0
+昆阳镇	kun yang zhen	0
+春湾镇	chun wan zhen	0
+普寿寺	pu shou si	0
+普济桥	pu ji qiao	0
+景德路	jing de lu	0
+曲塘镇	qu tang zhen	0
+曹甸镇	cao dian zhen	0
+曹秋道	cao qiu dao	0
+望德堂	wang de tang	0
+望月湖	wang yue hu	0
+望虞河	wang yu he	0
+朱昌镇	zhu chang zhen	0
+朱泾镇	zhu jing zhen	0
+李廷镇	li ting zhen	0
+李集村	li ji cun	0
+杜阮镇	du ruan zhen	0
+杨和镇	yang he zhen	0
+杨庄镇	yang zhuang zhen	0
+杨柳镇	yang liu zhen	0
+杨舍镇	yang she zhen	0
+杭甬运河	hang yong yun he	0
+松白路	song bai lu	0
+果园乡	guo yuan xiang	0
+果园镇	guo yuan zhen	0
+枫桥镇	feng qiao zhen	0
+柬政府	jian zheng fu	0
+柯坦镇	ke tan zhen	0
+柳树镇	liu shu zhen	0
+桂澜路	gui lan lu	0
+桃州镇	tao zhou zhen	0
+桃浦镇	tao pu zhen	0
+桑普多利亚队	sang pu duo li ya dui	0
+梁园镇	liang yuan zhen	0
+梁弄镇	liang nong zhen	0
+梅仙镇	mei xian zhen	0
+梅城镇	mei cheng zhen	0
+梅山镇	mei shan zhen	0
+梅川镇	mei chuan zhen	0
+梅江镇	mei jiang zhen	0
+梅溪镇	mei xi zhen	0
+梧桐镇	wu tong zhen	0
+棘洪滩	ji hong tan	0
+森田甘路	sen tian gan lu	0
+榜罗镇	bang luo zhen	0
+横林镇	heng lin zhen	0
+横栏镇	heng lan zhen	0
+横沙乡	heng sha xiang	0
+正太路	zheng tai lu	0
+步凤镇	bu feng zhen	0
+武阳镇	wu yang zhen	0
+民丹岛	min dan dao	0
+水冶镇	shui ye zhen	0
+水吉镇	shui ji zhen	0
+水警区	shui jing qu	0
+永丰乡	yong feng xiang	0
+永平镇	yong ping zhen	0
+永汉镇	yong han zhen	0
+汕头市公安局	shan tou shi gong an ju	0
+汕头经济特区	shan tou jing ji te qu	0
+汕樟路	shan zhang lu	0
+汝河路	ru he lu	0
+江南镇	jiang nan zhen	0
+江高镇	jiang gao zhen	0
+汤丹镇	tang dan zhen	0
+汤塘镇	tang tang zhen	0
+汤溪镇	tang xi zhen	0
+沈辽路	shen liao lu	0
+沙井镇	sha jing zhen	0
+沙沟村	sha gou cun	0
+沱江镇	tuo jiang zhen	0
+河东村	he dong cun	0
+河南建业队	he nan jian ye dui	0
+河西乡	he xi xiang	0
+河西村	he xi cun	0
+泉吉乡	quan ji xiang	0
+泗溪镇	si xi zhen	0
+泥溪镇	ni xi zhen	0
+洋口港	yang kou gang	0
+洛碛镇	luo qi zhen	0
+洞泾镇	dong jing zhen	0
+洪城路	hong cheng lu	0
+洪塘镇	hong tang zhen	0
+洪安镇	hong an zhen	0
+洪梅镇	hong mei zhen	0
+派潭镇	pai tan zhen	0
+济泺路	ji luo lu	0
+浏河镇	liu he zhen	0
+海城镇	hai cheng zhen	0
+海林镇	hai lin zhen	0
+海秀路	hai xiu lu	0
+海鲜楼	hai xian lou	0
+浸潭镇	jin tan zhen	0
+深惠路	shen hui lu	0
+清河镇	qing he zhen	0
+清莱府	qing lai fu	0
+渔洋关	yu yang guan	0
+渣甸山	zha dian shan	0
+温庄村	wen zhuang cun	0
+温陵路	wen ling lu	0
+渭塘镇	wei tang zhen	0
+港上镇	gang shang zhen	0
+湖南镇	hu nan zhen	0
+湖洋镇	hu yang zhen	0
+源潭镇	yuan tan zhen	0
+滨安路	bin an lu	0
+滨田麻里	bin tian ma li	0
+演丰镇	yan feng zhen	0
+漠阳江	mo yang jiang	0
+漫川关	man chuan guan	0
+潘庄村	pan zhuang cun	0
+潞州区	lu zhou qu	0
+潭头镇	tan tou zhen	0
+潮王路	chao wang lu	0
+焦庄村	jiao zhuang cun	0
+燕塘镇	yan tang zhen	0
+爱贤街	ai xian jie	0
+牧华路	mu hua lu	0
+特内里费岛	te nei li fei dao	0
+特呈岛	te cheng dao	0
+特派团	te pai tuan	0
+玉古路	yu gu lu	0
+玉渡山	yu du shan	0
+王寨村	wang zhai cun	0
+王岗镇	wang gang zhen	0
+环村路	huan cun lu	0
+瑶族自治县	yao zu zi zhi xian	0
+瓜沥镇	gua li zhen	0
+瓦店镇	wa dian zhen	0
+甘井镇	gan jing zhen	0
+甘溪镇	gan xi zhen	0
+田坝村	tian ba cun	0
+田安路	tian an lu	0
+田湾村	tian wan cun	0
+留余堂	liu yu tang	0
+留耕堂	liu geng tang	0
+白塔村	bai ta cun	0
+白塘镇	bai tang zhen	0
+白岩村	bai yan cun	0
+白水镇	bai shui zhen	0
+白沟镇	bai gou zhen	0
+监管区	jian guan qu	0
+真州镇	zhen zhou zhen	0
+石佛镇	shi fu zhen	0
+石宝镇	shi bao zhen	0
+石杨路	shi yang lu	0
+石梁镇	shi liang zhen	0
+石湾镇	shi wan zhen	0
+石溪村	shi xi cun	0
+石碌镇	shi lu zhen	0
+石铜路	shi tong lu	0
+碧桂路	bi gui lu	0
+礼嘉镇	li jia zhen	0
+神头岭	shen tou ling	0
+祥芝镇	xiang zhi zhen	0
+祥谦镇	xiang qian zhen	0
+福元路	fu yuan lu	0
+福圆美里	fu yuan mei li	0
+科丰路	ke feng lu	0
+秦庄村	qin zhuang cun	0
+程庄村	cheng zhuang cun	0
+程江镇	cheng jiang zhen	0
+章水镇	zhang shui zhen	0
+竹园镇	zhu yuan zhen	0
+竹林镇	zhu lin zhen	0
+第六团	di liu tuan	0
+简支梁桥	jian zhi liang qiao	0
+红二军团	hong er jun tuan	0
+红六军团	hong liu jun tuan	0
+红军总政治部	hong jun zong zheng zhi bu	0
+红卫村	hong wei cun	0
+红星村	hong xing cun	0
+纳瑟里	na se li	0
+练塘镇	lian tang zhen	0
+经四路	jing si lu	0
+结古镇	jie gu zhen	0
+统景镇	tong jing zhen	0
+绥安镇	sui an zhen	0
+维尔港	wei er gang	0
+维拉港	wei la gang	0
+绿华镇	lv hua zhen	0
+绿城队	lv cheng dui	0
+罗家镇	luo jia zhen	0
+罗泾镇	luo jing zhen	0
+罗溪镇	luo xi zhen	0
+翁丁村	weng ding cun	0
+翔凤镇	xiang feng zhen	0
+翟庄村	di zhuang cun	0
+老寨村	lao zhai cun	0
+老虎沟	lao hu gou	0
+老隆镇	lao long zhen	0
+耿庄村	geng zhuang cun	0
+联组会	lian zu hui	0
+聚贤堂	ju xian tang	0
+肖庄村	xiao zhuang cun	0
+胡埭镇	hu dai zhen	0
+胡庄村	hu zhuang cun	0
+胪岗镇	lu gang zhen	0
+舜华路	shun hua lu	0
+良德县	liang de xian	0
+艾日克村	ai ri ke cun	0
+芝罘岛	zhi fu dao	0
+芦溪镇	lu xi zhen	0
+芦苞镇	lu bao zhen	0
+英州镇	ying zhou zhen	0
+英林镇	ying lin zhen	0
+英红镇	ying hong zhen	0
+范庄村	fan zhuang cun	0
+莱法州	lai fa zhou	0
+莲麻村	lian ma cun	0
+菊花岛	ju hua dao	0
+萨福克郡	sa fu ke jun	0
+葛沽镇	ge gu zhen	0
+董塘镇	dong tang zhen	0
+蒋庄村	jiang zhuang cun	0
+蒙古政府	meng gu zheng fu	0
+蕉溪镇	jiao xi zhen	0
+藤州镇	teng zhou zhen	0
+虞山镇	yu shan zhen	0
+袁庄村	yuan zhuang cun	0
+裕溪路	yu xi lu	0
+西丽站	xi li zhan	0
+西五路	xi wu lu	0
+西庄村	xi zhuang cun	0
+西枝江	xi zhi jiang	0
+西簧乡	xi huang xiang	0
+西营镇	xi ying zhen	0
+角美镇	jiao mei zhen	0
+解放军总政治部	jie fang jun zong zheng zhi bu	0
+诸葛村	zhu ge cun	0
+诺希山	nuo xi shan	0
+谢岗镇	xie gang zhen	0
+谷陇镇	gu long zhen	0
+赤溪镇	chi xi zhen	0
+跃进桥	yue jin qiao	0
+辛庄村	xin zhuang cun	0
+辛庄镇	xin zhuang zhen	0
+辛店镇	xin dian zhen	0
+逍林镇	xiao lin zhen	0
+通安镇	tong an zhen	0
+通泰路	tong tai lu	0
+邢庄村	xing zhuang cun	0
+那吉镇	na ji zhen	0
+邵伯镇	shao bo zhen	0
+郑陆镇	zheng lu zhen	0
+郭家镇	guo jia zhen	0
+郭庄镇	guo zhuang zhen	0
+鄞江镇	yin jiang zhen	0
+酒埠江	jiu bu jiang	0
+酿溪镇	niang xi zhen	0
+采育镇	cai yu zhen	0
+里仁村	li ren cun	0
+金塘镇	jin tang zhen	0
+金瑞镇	jin rui zhen	0
+铁佛镇	tie fu zhen	0
+铭功路	ming gong lu	0
+铺集镇	pu ji zhen	0
+锡澄路	xi cheng lu	0
+锦尚镇	jin shang zhen	0
+锦秋路	jin qiu lu	0
+镇嵩军	zhen song jun	0
+镇淮楼	zhen huai lou	0
+镇隆镇	zhen long zhen	0
+闫夜桥	yan ye qiao	0
+闫希军	yan xi jun	0
+闫庄村	yan zhuang cun	0
+闸口镇	zha kou zhen	0
+阁皂山	ge zao shan	0
+阜沙镇	fu sha zhen	0
+阿依河	a yi he	0
+附城镇	fu cheng zhen	0
+陆埠镇	lu bu zhen	0
+陆家嘴金融贸易区	lu jia zui jin rong mao yi qu	0
+陈村镇	chen cun zhen	0
+陶家镇	tao jia zhen	0
+隆雪华堂	long xue hua tang	0
+雁洋镇	yan yang zhen	0
+雄州镇	xiong zhou zhen	0
+雅瑶镇	ya yao zhen	0
+集士港	ji shi gang	0
+霞美镇	xia mei zhen	0
+青创会	qing chuang hui	0
+青剑湖	qing jian hu	0
+青溪镇	qing xi zhen	0
+青莲镇	qing lian zhen	0
+青衣楼	qing yi lou	0
+颜集镇	yan ji zhen	0
+马兰村	ma lan cun	0
+马塘镇	ma tang zhen	0
+马头镇	ma tou zhen	0
+马安镇	ma an zhen	0
+驻澳门部队	zhu ao men bu dui	0
+骑龙村	qi long cun	0
+高埔镇	gao pu zhen	0
+高塘镇	gao tang zhen	0
+高平镇	gao ping zhen	0
+魏庄村	wei zhuang cun	0
+鲤景湾	li jing wan	0
+鸣翠湖	ming cui hu	0
+鸦鸿桥	ya hong qiao	0
+麻柳村	ma liu cun	0
+黄华镇	huang hua zhen	0
+黄埭镇	huang dai zhen	0
+黄岗镇	huang gang zhen	0
+黄桥镇	huang qiao zhen	0
+黄湾村	huang wan cun	0
+黄湾镇	huang wan zhen	0
+黄龙镇	huang long zhen	0
+黎明村	li ming cun	0
+龙仙镇	long xian zhen	0
+龙归镇	long gui zhen	0
+龙隐镇	long yin zhen	0
+丁庄村	ding zhuang cun	0
+红塘湾	hong tang wan	0
+花博园	hua bo yuan	0
+武烈河	wu lie he	0
+红六军	hong liu jun	0
+红八军	hong ba jun	0
+国旅总社	guo lv zong she	0
+客运处	ke yun chu	0
+东荆河	dong jing he	0
+龚家湾	gong jia wan	0
+何毅亭	he yi ting	0
+俄塔社	e ta she	0
+全公社	quan gong she	0
+利丰港	li feng gang	0
+劳改队	lao gai dui	0
+双桂堂	shuang gui tang	0
+哈通社	ha tong she	0
+唐官屯	tang guan tun	0
+宗峰岩	zong feng yan	0
+富力队	fu li dui	0
+山海城	shan hai cheng	0
+广鹿岛	guang lu dao	0
+戴征社	dai zheng she	0
+文工队	wen gong dui	0
+昌岗站	chang gang zhan	0
+权健队	quan jian dui	0
+李坤城	li kun cheng	0
+李岷城	li min cheng	0
+林小楼	lin xiao lou	0
+柳鹤亭	liu he ting	0
+毕庆堂	bi qing tang	0
+水保局	shui bao ju	0
+池峰城	chi feng cheng	0
+沙巴岛	sha ba dao	0
+浙江女排	zhe jiang nv pai	0
+激辛道	ji xin dao	0
+炼虚合道	lian xu he dao	0
+焦家湾	jiao jia wan	0
+申鑫队	shen xin dui	0
+纸品厂	zhi pin chang	0
+美新社	mei xin she	0
+胡玉亭	hu yu ting	0
+花水湾	hua shui wan	0
+袁占亭	yuan zhan ting	0
+财华社	cai hua she	0
+赵家堡	zhao jia bao	0
+郑蒲港	zheng pu gang	0
+金月湾	jin yue wan	0
+金茂湾	jin mao wan	0
+金茂逸墅	jin mao yi shu	0
+韩松洞	han song dong	0
+高虎城	gao hu cheng	0
+龙洲湾	long zhou wan	0
+丁字湾	ding zi wan	0
+晋冀豫	jin ji yu	0
+科森扎	ke sen zha	0
+星罗班	xing luo ban	0
+景忠山	jing zhong shan	0
+尼美根	ni mei gen	0
+阿夫林	a fu lin	0
+特侦组	te zhen zu	0
+法马利康	fa ma li kang	0
+马鬃岭	ma zong ling	0
+钟公庙	zhong gong miao	0
+桂芳园	gui fang yuan	0
+张吉怀	zhang ji huai	0
+中共广东	zhong gong guang dong	0
+纳希切万	na xi qie wan	0
+湿骨林	shi gu lin	0
