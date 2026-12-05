@@ -5313,3 +5313,409 @@ sort: by_weight
 爆座	bao zuo	0
 神锤	shen chui	0
 全司	quan si	0
+
+# 2026-12-05 新增：腾讯词库清理（404 词）
+专业书籍	zhuan ye shu ji	0
+串并口	chuan bing kou	0
+乌桕树	wu jiu shu	0
+交易类型	jiao yi lei xing	0
+产品代理	chan pin dai li	0
+产品品质	chan pin pin zhi	0
+产品型号	chan pin xing hao	0
+产品描述	chan pin miao shu	0
+产品目录	chan pin mu lu	0
+产品类别	chan pin lei bie	0
+代建制	dai jian zhi	0
+企业目录	qi ye mu lu	0
+作业点	zuo ye dian	0
+作家列表	zuo jia lie biao	0
+供应器	gong ying qi	0
+供气站	gong qi zhan	0
+保温套	bao wen tao	0
+信号楼	xin hao lou	0
+储气库	chu qi ku	0
+储集层	chu ji ceng	0
+偶合器	ou he qi	0
+光致溶血	guang zhi rong xue	0
+党员意识	dang yuan yi shi	0
+党员素质	dang yuan su zhi	0
+公寓床	gong yu chuang	0
+养鱼户	yang yu hu	0
+再侵染	zai qin ran	0
+写作方法	xie zuo fang fa	0
+农林牧业	nong lin mu ye	0
+冬油菜	dong you cai	0
+冲片机	chong pian ji	0
+冷冲压	leng chong ya	0
+减速马达	jian su ma da	0
+凝汽式	ning qi shi	0
+刑事侦察	xing shi zhen cha	0
+列车信息	lie che xin xi	0
+制动阀	zhi dong fa	0
+刮粪机	gua fen ji	0
+加油器	jia you qi	0
+动力站	dong li zhan	0
+包缝机	bao feng ji	0
+化工填料	hua gong tian liao	0
+卡他性	ka ta xing	0
+印染机械	yin ran ji xie	0
+卷烟机	juan yan ji	0
+历史书籍	li shi shu ji	0
+历史教案	li shi jiao an	0
+历史论文	li shi lun wen	0
+厚薄规	hou bao gui	0
+原油分析	yuan you fen xi	0
+双钢轮	shuang gang lun	0
+双面绒	shuang mian rong	0
+反应类型	fan ying lei xing	0
+反应罐	fan ying guan	0
+发光粉	fa guang fen	0
+发射结	fa she jie	0
+发热板	fa re ban	0
+可焊性	ke han xing	0
+号子声	hao zi sheng	0
+合成照	he cheng zhao	0
+合金刀具	he jin dao ju	0
+吊装带	diao zhuang dai	0
+吱吱响声	zi zi xiang sheng	0
+吸入压力	xi ru ya li	0
+吸水机	xi shui ji	0
+吹氧管	chui yang guan	0
+品牌策略	pin pai ce lve	0
+品牌设计	pin pai she ji	0
+商务师	shang wu shi	0
+商标纸	shang biao zhi	0
+喷射性	pen she xing	0
+回流阀	hui liu fa	0
+回转台	hui zhuan tai	0
+国际护士节	guo ji hu shi jie	0
+圆筒筛	yuan tong shai	0
+圆跳动	yuan tiao dong	0
+圆锯片	yuan ju pian	0
+土工膜	tu gong mo	0
+城市更新	cheng shi geng xin	0
+培养料	pei yang liao	0
+塑胶产品	su jiao chan pin	0
+增压风机	zeng ya feng ji	0
+壁纸漆	bi zhi qi	0
+复制技术	fu zhi ji shu	0
+复卷机	fu juan ji	0
+复合袋	fu he dai	0
+复式票	fu shi piao	0
+复膜机	fu mo ji	0
+大输液	da shu ye	0
+大口井	da kou jing	0
+大接访	da jie fang	0
+天元赛	tian yuan sai	0
+夹轨器	jia gui qi	0
+学生奶	xue sheng nai	0
+安全柜	an quan gui	0
+安全栅	an quan zha	0
+定影膜	ding ying mo	0
+宽屏版	kuan ping ban	0
+密集架	mi ji jia	0
+封切机	feng qie ji	0
+屋顶风机	wu ding feng ji	0
+属性数据	shu xing shu ju	0
+工业统计	gong ye tong ji	0
+工程装饰	gong cheng zhuang shi	0
+工艺美术家	gong yi mei shu jia	0
+带锯床	dai ju chuang	0
+干热岩	gan re yan	0
+干燥塔	gan zao ta	0
+干腐病	gan fu bing	0
+平台车	ping tai che	0
+并条机	bing tiao ji	0
+广告装饰	guang gao zhuang shi	0
+广告设备	guang gao she bei	0
+庭荫树	ting yin shu	0
+建材机械	jian cai ji xie	0
+开炼机	kai lian ji	0
+开门机	kai men ji	0
+引纸绳	yin zhi sheng	0
+弥雾机	mi wu ji	0
+彩印包装	cai yin bao zhuang	0
+彩涂卷	cai tu juan	0
+彩涂板	cai tu ban	0
+彩瓦机	cai wa ji	0
+彩绘机	cai hui ji	0
+彩色钢板	cai se gang ban	0
+影片资料	ying pian zi liao	0
+悄悄儿	qiao qiao er	0
+成才观	cheng cai guan	0
+成熟酶	cheng shu mei	0
+房管员	fang guan yuan	0
+手挽袋	shou wan dai	0
+手术过程	shou shu guo cheng	0
+手绘鞋	shou hui xie	0
+打井队	da jing dui	0
+打桩船	da zhuang chuan	0
+扶助金	fu zhu jin	0
+技术资格	ji shu zi ge	0
+抓钢机	zhua gang ji	0
+护理专科	hu li zhuan ke	0
+护理职业	hu li zhi ye	0
+报告文学集	bao gao wen xue ji	0
+抽屉锁	chou ti suo	0
+拆包机	chai bao ji	0
+拘禁罪	ju jin zui	0
+挂瓦条	gua wa tiao	0
+挤压加工	ji ya jia gong	0
+挤奶机	ji nai ji	0
+振动磨	zhen dong mo	0
+振捣器	zhen dao qi	0
+捐资助教	juan zi zhu jiao	0
+排列三	pai lie san	0
+排列五	pai lie wu	0
+排水器	pai shui qi	0
+排队机	pai dui ji	0
+探亲流	tan qin liu	0
+接口方式	jie kou fang shi	0
+接吻鱼	jie wen yu	0
+控制目标	kong zhi mu biao	0
+描述语言	miao shu yu yan	0
+援助团	yuan zhu tuan	0
+摇摆式	yao bai shi	0
+收获机	shou huo ji	0
+收费机	shou fei ji	0
+政治论文	zheng zhi lun wen	0
+救护队员	jiu hu dui yuan	0
+教学信息	jiao xue xin xi	0
+教学要求	jiao xue yao qiu	0
+教育网络	jiao yu wang luo	0
+数学论文	shu xue lun wen	0
+数控铣	shu kong xi	0
+整体面层	zheng ti mian ceng	0
+文化礼品	wen hua li pin	0
+文字广告	wen zi guang gao	0
+文字描述	wen zi miao shu	0
+文字效果	wen zi xiao guo	0
+文章生成	wen zhang sheng cheng	0
+断电器	duan dian qi	0
+新力军	xin li jun	0
+新论断	xin lun duan	0
+新攻势	xin gong shi	0
+旅客通道	lv ke tong dao	0
+旅游包	lv you bao	0
+旋涡泵	xuan wo beng	0
+无焊缝	wu han feng	0
+无车日	wu che ri	0
+日灼病	ri zhuo bing	0
+日用玻璃	ri yong bo li	0
+服务器资源	fu wu qi zi yuan	0
+服务室	fu wu shi	0
+木炭机	mu tan ji	0
+未成年工	wei cheng nian gong	0
+本科文化	ben ke wen hua	0
+本科课程	ben ke ke cheng	0
+机修钳工	ji xiu qian gong	0
+机螺钉	ji luo ding	0
+杀菌锅	sha jun guo	0
+杂色蛤	za se ha	0
+杜仲茶	du zhong cha	0
+松明子	song ming zi	0
+松鹤图	song he tu	0
+林木业	lin mu ye	0
+柿子皮	shi zi pi	0
+标准源	biao zhun yuan	0
+核心点	he xin dian	0
+树脂砂	shu zhi sha	0
+棉帐篷	mian zhang peng	0
+橡胶配件	xiang jiao pei jian	0
+次级绕组	ci ji rao zu	0
+毛驴车	mao lv che	0
+民用气	min yong qi	0
+气体设备	qi ti she bei	0
+气象仪	qi xiang yi	0
+氟碳漆	fu tan qi	0
+水利科学	shui li ke xue	0
+水家电	shui jia dian	0
+水暖配件	shui nuan pei jian	0
+水泥机械	shui ni ji xie	0
+汽车塑料	qi che su liao	0
+沉沙池	chen sha chi	0
+沥青泵	li qing beng	0
+泌乳期	mi ru qi	0
+注塑级	zhu su ji	0
+注油孔	zhu you kong	0
+浇注料	jiao zhu liao	0
+测定器	ce ding qi	0
+测试状态	ce shi zhuang tai	0
+测试项目	ce shi xiang mu	0
+涌水量	yong shui liang	0
+混合血清	hun he xue qing	0
+混合阀	hun he fa	0
+清净剂	qing jing ji	0
+渗水量	shen shui liang	0
+游览点	you lan dian	0
+湿气流	shi qi liu	0
+溶洞群	rong dong qun	0
+滑子菇	hua zi gu	0
+灰砂砖	hui sha zhuan	0
+炼胶机	lian jiao ji	0
+热力设备	re li she bei	0
+热挤压	re ji ya	0
+热油循环	re you xun huan	0
+热能设备	re neng she bei	0
+热风幕	re feng mu	0
+焊接式	han jie shi	0
+焙烧炉	bei shao lu	0
+焦宝石	jiao bao shi	0
+煅烧炉	duan shao lu	0
+煤末子	mei mo zi	0
+熟不拘礼	shu bu ju li	0
+爪蟾肽	zhao chan tai	0
+片状材料	pian zhuang cai liao	0
+特效代码	te xiao dai ma	0
+甘菊花	gan ju hua	0
+甘露水	gan lu shui	0
+生日花	sheng ri hua	0
+甲醇溶液	jia chun rong ye	0
+电力通信	dian li tong xin	0
+电动滚筒	dian dong gun tong	0
+电子制品	dian zi zhi pin	0
+电子工具	dian zi gong ju	0
+电子礼炮	dian zi li pao	0
+电工机械	dian gong ji xie	0
+电感式	dian gan shi	0
+电机车	dian ji che	0
+电机配件	dian ji pei jian	0
+电渣焊	dian zha han	0
+电源层	dian yuan ceng	0
+电站设备	dian zhan she bei	0
+电缆设备	dian lan she bei	0
+电脑线	dian nao xian	0
+电脑设计	dian nao she ji	0
+电解车间	dian jie che jian	0
+电讯器材	dian xun qi cai	0
+电阻炉	dian zu lu	0
+疏散出口	shu san chu kou	0
+病毒信息	bing du xin xi	0
+登山节	deng shan jie	0
+白三叶	bai san ye	0
+白枕鹤	bai zhen he	0
+百米桩	bai mi zhuang	0
+皮革化工	pi ge hua gong	0
+皮革机械	pi ge ji xie	0
+相溶性	xiang rong xing	0
+真空设备	zhen kong she bei	0
+督察室	du cha shi	0
+石材制品	shi cai zhi pin	0
+硅微粉	gui wei fen	0
+磁电式	ci dian shi	0
+禁飞令	jin fei ling	0
+科学教案	ke xue jiao an	0
+空气幕	kong qi mu	0
+空间信息	kong jian xin xi	0
+空间组成	kong jian zu cheng	0
+立功喜报	li gong xi bao	0
+站台雨棚	zhan tai yu peng	0
+策略管理	ce lve guan li	0
+管理卡	guan li ka	0
+管理对象	guan li dui xiang	0
+管道配件	guan dao pei jian	0
+类型信息	lei xing xin xi	0
+粉末涂料	fen mo tu liao	0
+粗滤器	cu lv qi	0
+粮油机械	liang you ji xie	0
+纺织器材	fang zhi qi cai	0
+线号机	xian hao ji	0
+组分分析	zu fen fen xi	0
+结构限制	jie gou xian zhi	0
+绝对运动	jue dui yun dong	0
+缓释肥料	huan shi fei liao	0
+耐火泥	nai huo ni	0
+耐磨钢	nai mo gang	0
+聚光器	ju guang qi	0
+胶粘带	jiao zhan dai	0
+膨胀节	peng zhang jie	0
+自熄性	zi xi xing	0
+艺术专科	yi shu zhuan ke	0
+艺术瓷	yi shu ci	0
+节气表	jie qi biao	0
+苦荞麦	ku qiao mai	0
+苦麻菜	ku ma cai	0
+英语教材	ying yu jiao cai	0
+英语论文	ying yu lun wen	0
+药包材	yao bao cai	0
+荷兰菊	he lan ju	0
+莲座期	lian zuo qi	0
+营养枝	ying yang zhi	0
+葡萄节	pu tao jie	0
+薄壁菌	bao bi jun	0
+薄片形	bao pian xing	0
+薄膜袋	bao mo dai	0
+薄隔板	bao ge ban	0
+血枯病	xue ku bing	0
+血浆车	xue jiang che	0
+血统工人	xue tong gong ren	0
+裁剪机	cai jian ji	0
+装饰玻璃	zhuang shi bo li	0
+解酒茶	jie jiu cha	0
+计算环境	ji suan huan jing	0
+计算资源	ji suan zi yuan	0
+认股证	ren gu zheng	0
+记录时间	ji lu shi jian	0
+设备设计	she bei she ji	0
+访问信息	fang wen xin xi	0
+课程管理	ke cheng guan li	0
+购买过程	gou mai guo cheng	0
+贯流式	guan liu shi	0
+贵宾票	gui bin piao	0
+资助款	zi zhu kuan	0
+跳舞草	tiao wu cao	0
+跳跳床	tiao tiao chuang	0
+车票价	che piao jia	0
+车载台	che zai tai	0
+轮纹病	lun wen bing	0
+输送泵	shu song beng	0
+达克罗	da ke luo	0
+连接结构	lian jie jie gou	0
+速测仪	su ce yi	0
+速生柳	su sheng liu	0
+道路灯	dao lu deng	0
+配线箱	pei xian xiang	0
+采购师	cai gou shi	0
+金属产品	jin shu chan pin	0
+金星奖	jin xing jiang	0
+金色花	jin se hua	0
+金针虫	jin zhen chong	0
+金银木	jin yin mu	0
+针刺毡	zhen ci zhan	0
+针织纱	zhen zhi sha	0
+钻井工程	zuan jing gong cheng	0
+钻铣床	zuan xi chuang	0
+钾血症	jia xue zheng	0
+铜板纸	tong ban zhi	0
+铣刨机	xi pao ji	0
+银粉漆	yin fen qi	0
+铸锻件	zhu duan jian	0
+销货单	xiao huo dan	0
+锦纶丝	jin lun si	0
+镂空雕	lou kong diao	0
+防火剂	fang huo ji	0
+防火堤	fang huo di	0
+防火层	fang huo ceng	0
+防爆设备	fang bao she bei	0
+阻力点	zu li dian	0
+除铁器	chu tie qi	0
+陶瓷封装	tao ci feng zhuang	0
+陶瓷球	tao ci qiu	0
+隆胸术	long xiong shu	0
+障碍灯	zhang ai deng	0
+难民所	nan min suo	0
+集气站	ji qi zhan	0
+雷击火	lei ji huo	0
+零时许	ling shi xu	0
+青釉瓷器	qing you ci qi	0
+项目风险	xiang mu feng xian	0
+风景树	feng jing shu	0
+风格特征	feng ge te zheng	0
+饮料机械	yin liao ji xie	0
+饱和器	bao he qi	0
+高压硅堆	gao ya gui dui	0
+鬼子姜	gui zi jiang	0
+麻花钻	ma hua zuan	0
+黄水疮	huang shui chuang	0
+黄金梨	huang jin li	0
+黄金槐	huang jin huai	0
