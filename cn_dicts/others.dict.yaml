@@ -5719,3 +5719,146 @@ sort: by_weight
 黄水疮	huang shui chuang	0
 黄金梨	huang jin li	0
 黄金槐	huang jin huai	0
+
+# 2026-12-05 新增：腾讯词库清理（技术词及常见站点 141 词）
+专业厂	zhuan ye chang	0
+专用箱	zhuan yong xiang	0
+中文舞曲	zhong wen wu qu	0
+中青班	zhong qing ban	0
+互联网内容	hu lian wang nei rong	0
+产加销	chan jia xiao	0
+人像卡	ren xiang ka	0
+促销服	cu xiao fu	0
+分析测试	fen xi ce shi	0
+创意作品	chuang yi zuo pin	0
+功能属性	gong neng shu xing	0
+双学双比	shuang xue shuang bi	0
+周边产品	zhou bian chan pin	0
+唐山陶瓷	tang shan tao ci	0
+商业空间	shang ye kong jian	0
+图标工具	tu biao gong ju	0
+塑料市场	su liao shi chang	0
+外汇新闻	wai hui xin wen	0
+外资来源	wai zi lai yuan	0
+女性手机	nv xing shou ji	0
+学习性	xue xi xing	0
+寒露风	han lu feng	0
+尼龙管	ni long guan	0
+巡更机	xun geng ji	0
+建交国	jian jiao guo	0
+心腹爪牙	xin fu zhao ya	0
+慢走丝	man zou si	0
+收市报	shou shi bao	0
+机要处	ji yao chu	0
+条幅机	tiao fu ji	0
+汽车精品	qi che jing pin	0
+沈阳房产	shen yang fang chan	0
+消防船	xiao fang chuan	0
+涤纶纱	di lun sha	0
+环境设备	huan jing she bei	0
+环湖赛	huan hu sai	0
+玻璃产品	bo li chan pin	0
+玻璃设备	bo li she bei	0
+电子型	dian zi xing	0
+监狱检察	jian yu jian cha	0
+直罗镇战役	zhi luo zhen zhan yi	0
+礼品玩具	li pin wan ju	0
+礼赠品	li zeng pin	0
+职业服	zhi ye fu	0
+肤轻松	fu qing song	0
+舞蹈节	wu dao jie	0
+英文舞曲	ying wen wu qu	0
+蒋氏家族	jiang shi jia zu	0
+观赏鸽	guan shang ge	0
+计算机领域	ji suan ji ling yu	0
+语文版	yu wen ban	0
+贫困帽子	pin kun mao zi	0
+轻生女	qing sheng nv	0
+防务展	fang wu zhan	0
+预聚物	yu ju wu	0
+领导品牌	ling dao pin pai	0
+高档礼品	gao dang li pin	0
+鸽子花	ge zi hua	0
+龙血玄黄	long xue xuan huang	0
+龙血凤髓	long xue feng sui	0
+血风肉雨	xue feng rou yu	0
+天同星	tian tong xing	0
+大福晋	da fu jin	0
+热力管网	re li guan wang	0
+供暖管网	gong nuan guan wang	0
+蜂窝移动通信网	feng wo yi dong tong xin wang	0
+初效过滤网	chu xiao guo lv wang	0
+边坡防护网	bian po fang hu wang	0
+千兆位以太网	qian zhao wei yi tai wang	0
+智能微网	zhi neng wei wang	0
+智能微电网	zhi neng wei dian wang	0
+二次滤网	er ci lv wang	0
+二次管网	er ci guan wang	0
+消防管网	xiao fang guan wang	0
+综合管网	zong he guan wang	0
+输水管网	shu shui guan wang	0
+雨污管网	yu wu guan wang	0
+集中供热管网	ji zhong gong re guan wang	0
+市政供水管网	shi zheng gong shui guan wang	0
+老旧管网	lao jiu guan wang	0
+截污管网	jie wu guan wang	0
+庭院管网	ting yuan guan wang	0
+区域路网	qu yu lu wang	0
+支路网	zhi lu wang	0
+主干路网	zhu gan lu wang	0
+主管网	zhu guan wang	0
+干线路网	gan xian lu wang	0
+全路网	quan lu wang	0
+农村路网	nong cun lu wang	0
+周边路网	zhou bian lu wang	0
+城区路网	cheng qu lu wang	0
+片区路网	pian qu lu wang	0
+骨干路网	gu gan lu wang	0
+骨架路网	gu jia lu wang	0
+城际铁路网	cheng ji tie lu wang	0
+快速铁路网	kuai su tie lu wang	0
+体育围网	ti yu wei wang	0
+球场围网	qiu chang wei wang	0
+篮球场围网	lan qiu chang wei wang	0
+足球场围网	zu qiu chang wei wang	0
+网球场围网	wang qiu chang wei wang	0
+羽毛球场围网	yu mao qiu chang wei wang	0
+排球场围网	pai qiu chang wei wang	0
+运动场围网	yun dong chang wei wang	0
+钢丝绳网	gang si sheng wang	0
+不锈钢丝网	bu xiu gang si wang	0
+不锈钢筛网	bu xiu gang shai wang	0
+不锈钢绳网	bu xiu gang sheng wang	0
+金属筛网	jin shu shai wang	0
+锰钢筛网	meng gang shai wang	0
+镀锌钢丝网	du xin gang si wang	0
+焊接钢丝网	han jie gang si wang	0
+外墙钢丝网	wai qiang gang si wang	0
+防裂钢丝网	fang lie gang si wang	0
+振动筛网	zhen dong shai wang	0
+振动筛筛网	zhen dong shai shai wang	0
+气液过滤网	qi ye guo lv wang	0
+汽液过滤网	qi ye guo lv wang	0
+血液滤网	xue ye lv wang	0
+矿筛网	kuang shai wang	0
+柔性防护网	rou xing fang hu wang	0
+主动防护网	zhu dong fang hu wang	0
+被动防护网	bei dong fang hu wang	0
+主动边坡防护网	zhu dong bian po fang hu wang	0
+被动边坡防护网	bei dong bian po fang hu wang	0
+菱形边坡防护网	ling xing bian po fang hu wang	0
+爬架防护网	pa jia fang hu wang	0
+电梯物联网	dian ti wu lian wang	0
+消防物联网	xiao fang wu lian wang	0
+智慧消防物联网	zhi hui xiao fang wu lian wang	0
+配电物联网	pei dian wu lian wang	0
+天基物联网	tian ji wu lian wang	0
+供应链物联网	gong ying lian wu lian wang	0
+党建网	dang jian wang	0
+红网	hong wang	0
+鲁网	lu wang	0
+水母网	shui mu wang	0
+北京日报网	bei jing ri bao wang	0
+工博会	gong bo hui	0
+陶博会	tao bo hui	0
+体博会	ti bo hui	0
