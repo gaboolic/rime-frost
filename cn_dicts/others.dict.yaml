@@ -6078,3 +6078,210 @@ sort: by_weight
 鞭梢	bian shao	0
 日龄	ri ling	0
 抬笔	tai bi	0
+
+# 2026-12-16 新增：AIHOT 语料挖词（205 词）
+提示注入	ti shi zhu ru	0
+红队测试	hong dui ce shi	0
+红队人员	hong dui ren yuan	0
+红队演练	hong dui yan lian	0
+思维链	si wei lian	0
+链式思维	lian shi si wei	0
+链式推理	lian shi tui li	0
+多步推理	duo bu tui li	0
+混合专家	hun he zhuan jia	0
+路由专家	lu you zhuan jia	0
+专家并行	zhuan jia bing xing	0
+共享专家	gong xiang zhuan jia	0
+投机解码	tou ji jie ma	0
+推测解码	tui ce jie ma	0
+预填充	yu tian chong	0
+预填充池	yu tian chong chi	0
+预取	yu qu	0
+指令遵循	zhi ling zun xun	0
+指令跟随	zhi ling gen sui	0
+指令层级	zhi ling ceng ji	0
+指令微调	zhi ling wei tiao	0
+奖励黑客	jiang li hei ke	0
+奖励作弊	jiang li zuo bi	0
+奖励函数	jiang li han shu	0
+沙箱逃逸	sha xiang tao yi	0
+沙箱隔离	sha xiang ge li	0
+深伪	shen wei	0
+越狱攻击	yue yu gong ji	0
+通用越狱	tong yong yue yu	0
+注入防御	zhu ru fang yu	0
+后门攻击	hou men gong ji	0
+投毒样本	tou du yang ben	0
+数据投毒	shu ju tou du	0
+蒸馏攻击	zheng liu gong ji	0
+模型蒸馏	mo xing zheng liu	0
+知识蒸馏	zhi shi zheng liu	0
+监督微调	jian du wei tiao	0
+全量微调	quan liang wei tiao	0
+中期训练	zhong qi xun lian	0
+重训	chong xun	0
+灾难性遗忘	zai nan xing yi wang	0
+机器遗忘	ji qi yi wang	0
+对齐审计	dui qi shen ji	0
+对齐失败	dui qi shi bai	0
+对齐事故	dui qi shi gu	0
+安全对齐	an quan dui qi	0
+失准报告	shi zhun bao gao	0
+失准事件	shi zhun shi jian	0
+失准监控	shi zhun jian kong	0
+审计博弈	shen ji bo yi	0
+越权访问	yue quan fang wen	0
+最小权限	zui xiao quan xian	0
+数据驻留	shu ju zhu liu	0
+数据飞轮	shu ju fei lun	0
+凭据窃取	ping ju qie qu	0
+侧信道	ce xin dao	0
+内容溯源	nei rong su yuan	0
+文本水印	wen ben shui yin	0
+水印技术	shui yin ji shu	0
+评估器	ping gu qi	0
+评分器	ping fen qi	0
+规划器	gui hua qi	0
+标注者	biao zhu zhe	0
+子代理	zi dai li	0
+子智能体	zi zhi neng ti	0
+自主代理	zi zhu dai li	0
+编码代理	bian ma dai li	0
+编程助手	bian cheng zhu shou	0
+工具调用	gong ju diao yong	0
+代码围栏	dai ma wei lan	0
+斜杠命令	xie gang ming ling	0
+函数签名	han shu qian ming	0
+上下文窗口	shang xia wen chuang kou	0
+长上下文	chang shang xia wen	0
+上下文腐化	shang xia wen fu hua	0
+上下文长度	shang xia wen chang du	0
+上下文压缩	shang xia wen ya suo	0
+前缀缓存	qian zhui huan cun	0
+缓存命中	huan cun ming zhong	0
+缓存读取	huan cun du qu	0
+缓存过期	huan cun guo qi	0
+共享缓存	gong xiang huan cun	0
+首字延迟	shou zi yan chi	0
+解码速度	jie ma su du	0
+推理效率	tui li xiao lv	0
+推理栈	tui li zhan	0
+推理强度	tui li qiang du	0
+推理档位	tui li dang wei	0
+推理框架	tui li kuang jia	0
+约束解码	yue shu jie ma	0
+拒绝采样	ju jue cai yang	0
+测试时计算	ce shi shi ji suan	0
+推理时扩展	tui li shi kuo zhan	0
+长思考	chang si kao	0
+努力级别	nu li ji bie	0
+长时程	chang shi cheng	0
+长程任务	chang cheng ren wu	0
+跨会话	kua hui hua	0
+跨端	kua duan	0
+跨云	kua yun	0
+周活	zhou huo	0
+周活跃	zhou huo yue	0
+竞态	jing tai	0
+逐位	zhu wei	0
+秒级	miao ji	0
+去标识化	qu biao zhi hua	0
+检索增强	jian suo zeng qiang	0
+向量搜索	xiang liang sou suo	0
+向量检索	xiang liang jian suo	0
+向量嵌入	xiang liang qian ru	0
+私测	si ce	0
+持久记忆	chi jiu ji yi	0
+生产就绪	sheng chan jiu xu	0
+研究预览	yan jiu yu lan	0
+首帧	shou zhen	0
+尾帧	wei zhen	0
+末帧	mo zhen	0
+图生视频	tu sheng shi pin	0
+文生图	wen sheng tu	0
+视频生成	shi pin sheng cheng	0
+文生视频	wen sheng shi pin	0
+图生图	tu sheng tu	0
+文生语音	wen sheng yu yin	0
+语音克隆	yu yin ke long	0
+声音克隆	sheng yin ke long	0
+唇形同步	chun xing tong bu	0
+口型同步	kou xing tong bu	0
+大语言模型	da yu yan mo xing	0
+开源模型	kai yuan mo xing	0
+闭源模型	bi yuan mo xing	0
+前沿模型	qian yan mo xing	0
+后训练	hou xun lian	0
+模型权重	mo xing quan zhong	0
+多模态模型	duo mo tai mo xing	0
+编码模型	bian ma mo xing	0
+视频模型	shi pin mo xing	0
+语音模型	yu yin mo xing	0
+音乐模型	yin yue mo xing	0
+开源大模型	kai yuan da mo xing	0
+基座模型	ji zuo mo xing	0
+基模	ji mo	0
+世界模型	shi jie mo xing	0
+具身智能	ju shen zhi neng	0
+扩散模型	kuo san mo xing	0
+开放权重	kai fang quan zhong	0
+开源权重	kai yuan quan zhong	0
+万亿参数	wan yi can shu	0
+活跃参数	huo yue can shu	0
+智能指数	zhi neng zhi shu	0
+线性注意力	xian xing zhu yi li	0
+稀疏注意力	xi shu zhu yi li	0
+混合精度	hun he jing du	0
+张量并行	zhang liang bing xing	0
+流水线并行	liu shui xian bing xing	0
+内核融合	nei he rong he	0
+注意力头	zhu yi li tou	0
+前向传播	qian xiang chuan bo	0
+激活探针	ji huo tan zhen	0
+消融实验	xiao rong shi yan	0
+幻觉率	huan jue lv	0
+失败模式	shi bai mo shi	0
+知识工作	zhi shi gong zuo	0
+知识截止	zhi shi jie zhi	0
+波次	bo ci	0
+增员	zeng yuan	0
+配水	pei shui	0
+嵌字	qian zi	0
+盲品	mang pin	0
+砖红	zhuan hong	0
+暖光	nuan guang	0
+脑暴	nao bao	0
+抽帧	chou zhen	0
+插桩	cha zhuang	0
+锁页内存	suo ye nei cun	0
+主机内存	zhu ji nei cun	0
+主机存储	zhu ji cun chu	0
+显存占用	xian cun zhan yong	0
+存内计算	cun nei ji suan	0
+限缩	xian suo	0
+回灌	hui guan	0
+检入	jian ru	0
+正类	zheng lei	0
+示教	shi jiao	0
+无袖带	wu xiu dai	0
+袖带	xiu dai	0
+万卡级	wan ka ji	0
+弱到强	ruo dao qiang	0
+马特廖什卡	ma te liao shi ka	0
+湿实验室	shi shi yan shi	0
+虚拟试穿	xu ni shi chuan	0
+私募配售	si mu pei shou	0
+投前估值	tou qian gu zhi	0
+循环融资	xun huan rong zi	0
+年化营收	nian hua ying shou	0
+年化收入	nian hua shou ru	0
+软件工厂	ruan jian gong chang	0
+网络靶场	wang luo ba chang	0
+监管俘获	jian guan fu huo	0
+版权诉讼	ban quan su song	0
+全息对偶	quan xi dui ou	0
+火山方舟	huo shan fang zhou	0
+腾讯元宝	teng xun yuan bao	0
+硅基流动	gui ji liu dong	0
+灵波	ling bo	0
+蚂蚁灵波	ma yi ling bo	0
