@@ -1,0 +1,28 @@
+# encoding: utf-8
+---
+recipe:
+  Rx: others/recipes/full
+  args:
+  description: >-
+    完整安装、更新
+install_files: >-
+  cn_dicts/*.*
+  en_dicts/*.*
+  cn_dicts_cell/*.*
+  opencc/*.*
+  lua/*.*
+  lua/aux_code/*.*
+  lua/cold_word_drop/*.*
+  default.yaml
+  rime_frost.schema.yaml
+  rime_frost.dict.yaml
+  rime_frost_*.schema.yaml
+  rime_frost_*.dict.yaml
+  symbols_v.yaml
+  radical_pinyin.schema.yaml
+  radical_pinyin.dict.yaml
+  melt_eng.schema.yaml
+  melt_eng_t9.schema.yaml
+  melt_eng.dict.yaml
+  custom_phrase.txt
+  zh-moqi.gram
